@@ -1,0 +1,21 @@
+{
+  "model": "CNN+Attention",
+  "num_classes": 39,
+  "results": {
+    "FP32": {
+      "path": "./onnx_cnn_attention\\cnn_attention_fp32.onnx",
+      "size_mb": 19.443137168884277,
+      "latency_ms": 6.041839992394671
+    },
+    "FP16": {
+      "path": "./onnx_cnn_attention\\cnn_attention_fp16.onnx",
+      "size_mb": 9.793158531188965,
+      "latency_ms": 5.911424000514671
+    },
+    "INT8": {
+      "path": "./onnx_cnn_attention\\cnn_attention_int8.onnx",
+      "size_mb": 5.256462097167969,
+      "latency_ms": null
+    }
+  }
+}

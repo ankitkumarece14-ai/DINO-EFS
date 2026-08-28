@@ -1,0 +1,9 @@
+# Ignore output directories and models
+experiments/outputs/
+experiments/outputs_plant_disease/
+__pycache__/
+*.pyc
+*.pth
+*.pt
+*.onnx
+.DS_Store
